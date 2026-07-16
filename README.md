@@ -78,6 +78,7 @@ We encourage contributions from the community, so if you have a favorite develop
 
   - [ToolHover](https://toolhover.com) - Free online developer utilities including JSON formatter & validator, password generator, hash
   generator, Base64 encoder/decoder, text counter & converter, and QR code generator.
+  - [Brevio](https://brevio.pro) - Free in-browser dev utilities (JSON formatter, JWT decoder, base64, hash, UUID, regex, diff, and more). Everything runs client-side — no upload, no account, works offline.
 
 #### Integrated Development Environments (IDEs)
 
